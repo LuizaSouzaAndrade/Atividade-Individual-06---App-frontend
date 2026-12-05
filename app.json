@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Minha Biblioteca",
+    "slug": "minha-biblioteca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "usesCleartextTraffic": true }
+  }
+}
